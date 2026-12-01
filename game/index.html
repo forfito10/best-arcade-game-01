@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MOTHLIGHT — a lantern-moth arcade game</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #070a1c;
+    min-height: 100%;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    font-family: "Trebuchet MS", Verdana, sans-serif;
+  }
+  #wrap {
+    text-align: center;
+  }
+  canvas {
+    display: block;
+    width: min(1280px, 100vw);
+    height: auto;
+    background: #0b1030;
+    box-shadow: 0 0 60px rgba(120, 110, 255, 0.25);
+  }
+  #hint {
+    color: #8fa0d8;
+    font-size: 13px;
+    margin: 10px 0 0;
+  }
+  #hint b { color: #ffe9a3; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <p id="hint"><b>Arrows / WASD or mouse</b> to fly &nbsp;·&nbsp; <b>Space / click</b> to dash &nbsp;·&nbsp; <b>P</b> pause &nbsp;·&nbsp; <b>R</b> restart</p>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
